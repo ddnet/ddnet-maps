@@ -1,12 +1,12 @@
 
 ─── NEW MAPS ───
+3|Celeste|Quix & texnonik
 4|Revenge|VebRantium
 2|Kidou|paproninja
 2|Just DoubleJump|Tropo
 3|Grief|shini❡ami & матвей
 2|Patica|paproninja
 4|synopsis|Doshik
-2|climbup|EntityMC & 在这里等你
 
 ─── SELECTED MAPS ───
 2|After the Cataclysm|Soignar
@@ -130,6 +130,7 @@
 2|Chill Let's Climb 2|Chill [TD]
 2|Chill Let's Climb 3|Chill [TD]
 3|CHILLUMINATI|ChillerDragon
+2|climbup|EntityMC & 在这里等你
 4|Cloud Dreams|N9mkOik
 3|combo II|BlaGK
 3|Compera|Exotix
