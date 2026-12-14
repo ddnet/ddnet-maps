@@ -1,12 +1,12 @@
 
 ─── NEW MAPS ───
+3|Cosmic|PRO_Gaming1921 & ɳ0vą
 4|Inferno|Ililja_
 4|Reef|PRO_Gaming1921 & wee
 3|Midsummer Night|pinfandsj
 5|cutee|Doshik
 4|Shortcut|Zweitleben
 4|Mitosis|Doshik
-4|Rude Buster|EpicGamerYoubug & Paxtell
 
 ─── SELECTED MAPS ───
 1|A World Beyond|Hindu
@@ -344,6 +344,7 @@
 3|Roaming|mikey12
 4|Rockstar|Bixes
 4|Rocky Horror Fly|Hidden-Ezio
+4|Rude Buster|EpicGamerYoubug & Paxtell
 2|Ruin|Silex
 3|Run into the light|Silex & <BµmM>
 2|Scabrous|NeoN & Silex
