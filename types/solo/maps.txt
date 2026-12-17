@@ -1,12 +1,12 @@
 
 ─── NEW MAPS ───
+1|deep space|文哥牛逼 & Zag bagis
 3|Celeste|Quix & texnonik
 4|Revenge|VebRantium
 2|Kidou|paproninja
 2|Just DoubleJump|Tropo
 3|Grief|shini❡ami & матвей
 2|Patica|paproninja
-4|synopsis|Doshik
 
 ─── SELECTED MAPS ───
 2|After the Cataclysm|Soignar
@@ -383,6 +383,7 @@
 4|Sunburst2|Ninjed
 3|Sunny Night|Deeper
 3|Swingaroo|Knuski
+4|synopsis|Doshik
 1|T-Sport|Im 'corneum
 1|taser|Welshi
 2|Tee Legends 1|Bee & Alias
