@@ -1,12 +1,12 @@
 
 ─── NEW MAPS ───
+1|Misty|bkz0620 & xsxz
 1|Cloudberry Fields|Welf
 4|Down Bass|матвей & веселуhа
 3|Bloom|paproninja & Ililja_
 4|Monochrome|shini❡ami & матвей
 3|Cansada|qxdFox & PRO_Gaming1921
 4|Not Novice|wee & Ybivawka~
-4|Romantic|Wartoz & ɳ0vą
 
 ─── SELECTED MAPS ───
 4|Afternoon|Hindu
@@ -291,6 +291,7 @@
 3|Resoren|Revelo
 3|Rivendell|hannibal & hi_leute_gll
 1|rizek|Fňokurka oo7
+4|Romantic|Wartoz & ɳ0vą
 2|Rotate|Pipou
 3|Run Free|fikmesån
 4|Sabell|Evoli
